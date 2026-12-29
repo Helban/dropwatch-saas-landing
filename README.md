@@ -1,7 +1,7 @@
 # Dropwatch — SaaS landing page (demo)
 
 A conversion-focused landing page for a fictional price and stock monitoring
-SaaS. Hand-coded as a static site: semantic HTML, inlined CSS, and a small
+SaaS. A static site: semantic HTML, inlined CSS, and a small
 vanilla JavaScript file. No framework, no build step, no dependencies.
 
 Live: https://dropwatch.helban.dev
